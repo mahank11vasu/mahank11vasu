@@ -21,6 +21,14 @@ Based in Jodhpur / Gurugram, India.
 
 ---
 
+## 🔨 Building now
+
+- **agentbudgie**: a small open-source guard for AI coding agents (Claude Code first, then Codex and Gemini CLI). It stops stuck loops, unchanged re-reads, huge command outputs and runaway sessions before they burn your quota, and leaves a save point so a stopped task carries on in a new session. Local only, no proxy, no API keys. Coming soon.
+- **Stream clipper**: AI that watches long gaming streams, finds the best moments and cuts them into vertical Shorts with captions.
+- **Learning ML from scratch**: predicting T20 cricket scores, from gradient descent by hand to real IPL data.
+
+---
+
 ## 🚀 Personal projects
 
 | Project | What it is | Stack |
@@ -28,7 +36,6 @@ Based in Jodhpur / Gurugram, India.
 | [TurboTunes](https://github.com/mahank11vasu/TurboTunes) | Vehicle servicing platform: bookings, mechanic workflow, admin panel | React, PHP, MySQL |
 | [Western Engage](https://github.com/mahank11vasu/WesternEngage) | Hotel booking site for Jaisalmer with email enquiries | PHP, MySQL |
 | [Sugandh Shop](https://github.com/mahank11vasu/Sugandh) | Flower e-commerce store with cart, orders and admin (BCA project) | PHP, MySQL |
-| [LoginAuth](https://github.com/mahank11vasu/LoginAuth) | Login and signup with hashed passwords and validation | Node.js, Express, MongoDB, React |
 | [Desert Pearl Resort](https://www.desertpearlresort.com) | Resort website with packages and enquiries | React, PHP, MySQL |
 
 ---
@@ -37,9 +44,9 @@ Based in Jodhpur / Gurugram, India.
 
 - **Mobile:** React Native, Redux Toolkit, Firebase messaging, Razorpay SDK
 - **Frontend:** React, MUI, React Query, Zustand, Tailwind
-- **Backend:** Node.js, Express, MongoDB/Mongoose, REST APIs, JWT, cron jobs
+- **Backend:** Node.js, TypeScript, Express, MongoDB/Mongoose, REST APIs, JWT, cron jobs
 - **Integrations:** Razorpay, WhatsApp Business API, MSG91, AWS S3
-- **AI / video:** Python, YOLO object detection, OpenCV, FFmpeg, OBS, vMix
+- **AI / video:** Python, YOLO object detection, OpenCV, Whisper speech-to-text, FFmpeg, OBS, vMix
 - **Also:** PHP, MySQL, Java, C/C++, Git, GitLab CI
 
 ---
