@@ -23,7 +23,7 @@ Based in Jodhpur / Gurugram, India.
 
 ## 🔨 Building now
 
-- **agentbudgie**: a small open-source guard for AI coding agents (Claude Code first, then Codex and Gemini CLI). It stops stuck loops, unchanged re-reads, huge command outputs and runaway sessions before they burn your quota, and leaves a save point so a stopped task carries on in a new session. Local only, no proxy, no API keys. Coming soon.
+- **A budget guard for AI coding agents**: a small open-source tool for Claude Code, Codex and Antigravity CLI. It stops stuck loops, unchanged re-reads, huge command outputs and runaway sessions before they burn your quota, and leaves a save point so a stopped task carries on in a new session. Runs locally, no proxy, no API keys. Launching soon.
 - **Stream clipper**: AI that watches long gaming streams, finds the best moments and cuts them into vertical Shorts with captions.
 - **Learning ML from scratch**: predicting T20 cricket scores, from gradient descent by hand to real IPL data.
 
