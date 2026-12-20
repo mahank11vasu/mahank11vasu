@@ -1,60 +1,57 @@
-<h1 align="center">Hi 👋, I'm Mahank Vasu</h1>
-<h3 align="center">MCA Student | Fresher</h3>
+<h1 align="center">Hi, I'm Mahank Vasu 👋</h1>
+<h3 align="center">Full-stack developer · React Native · Node.js · Payments · Computer vision</h3>
 
 <p align="center">
-I'm an MCA student at Lachoo Memorial College of Science & Technology, Jodhpur, passionate about Salesforce development, web development, and app creation. With hands-on experience in creating innovative projects, I'm eager to contribute to impactful teams and build my expertise in emerging technologies.
+I build and ship production apps end to end: mobile apps on the Play Store and App Store, the APIs behind them,
+payment flows that don't lose money, and admin tools that teams use every day.
+Based in Jodhpur / Gurugram, India.
 </p>
 
-- 🌱 **Currently Learning:** Python, PHP, Node.js, React, Salesforce (Admin & Developer skills)
-- 🎓 **Education:** Pursuing MCA | BCA Graduate (2023) | Lachoo Memorial College, Jodhpur
-- 💬 **Ask me about:** HTML, CSS, JavaScript, Java, C, C++, PHP, SQL
-- 📫 **Reach me at:** mahank11vasu@gmail.com
-- 🏆 **Certifications:** Salesforce Certified AI Associate
+---
+
+## 🏏 What I work on
+
+**Developer at [One7 Sports](https://one7sports.com)**: a sports platform for booking cricket grounds, events and leagues.
+
+- **Player app** (React Native, iOS + Android): ground booking, split payments, events, push notifications, Google and Apple sign-in.
+- **Partner app** (React Native) for ground owners and staff: bookings board, offers, live dashboards, payment collection.
+- **Backend** (Node.js, Express, MongoDB): bookings, Razorpay payments and refunds with safe balance updates, WhatsApp and SMS alerts, scheduled jobs.
+- **Admin panel** (React, MUI, React Query): billing, invoices, dashboards and reports.
+- **Live streaming and AI match clips**: OBS/vMix match streams, plus a computer-vision pipeline that cuts player highlights from match video.
 
 ---
 
-## 🚀 Projects
+## 🚀 Personal projects
 
-### Sugandh Shop - E-Commerce Website
-**Description:** Developed an e-commerce platform for purchasing flowers and bouquets as part of my BCA project.  
-**Technologies:** HTML, CSS, PHP, MySQL  
-**Achievements:** Delivered a user-friendly shopping interface with secure database integration.
-
-### Western Engage - Hotel Booking Website
-**Description:** Created a hotel booking system for Jaisalmer hotels, facilitating inquiry submissions with email notifications.  
-**Technologies:** HTML, CSS, PHP, MySQL  
-**Achievements:** Improved user and admin communication with automated responses.
-
-### Desert Pearl Resort - Resort Booking Website (https://www.desertpearlresort.com)
-**Description:** Built a responsive website to showcase resort services and packages.  
-**Technologies:** React, Bootstrap, PHP, MySQL  
-**Achievements:** Integrated a dynamic backend with a seamless user interface.
-
-### TurboTunes - Vehicle Servicing Platform
-**Description:** Designed a platform for vehicle service bookings and workflow management.  
-**Technologies:** PHP, React, Bootstrap, MySQL  
-**Key Features:** User login, mechanic workflows, admin panel, and dynamic database management.
+| Project | What it is | Stack |
+|---|---|---|
+| [TurboTunes](https://github.com/mahank11vasu/TurboTunes) | Vehicle servicing platform: bookings, mechanic workflow, admin panel | React, PHP, MySQL |
+| [Western Engage](https://github.com/mahank11vasu/WesternEngage) | Hotel booking site for Jaisalmer with email enquiries | PHP, MySQL |
+| [Sugandh Shop](https://github.com/mahank11vasu/Sugandh) | Flower e-commerce store with cart, orders and admin (BCA project) | PHP, MySQL |
+| [LoginAuth](https://github.com/mahank11vasu/LoginAuth) | Login and signup with hashed passwords and validation | Node.js, Express, MongoDB, React |
+| [Desert Pearl Resort](https://www.desertpearlresort.com) | Resort website with packages and enquiries | React, PHP, MySQL |
 
 ---
 
-## 🛠 Skills and Tools
-- **Languages:** Python, PHP, Java, JavaScript, C, C++, HTML, CSS, SQL
-- **Frameworks:** React, ASP.NET, Bootstrap
-- **Tools:** VS Code, XAMPP, MySQL, Salesforce Admin
-- **Concepts:** SDLC, API Integration
+## 🛠 Tech I use
+
+- **Mobile:** React Native, Redux Toolkit, Firebase messaging, Razorpay SDK
+- **Frontend:** React, MUI, React Query, Zustand, Tailwind
+- **Backend:** Node.js, Express, MongoDB/Mongoose, REST APIs, JWT, cron jobs
+- **Integrations:** Razorpay, WhatsApp Business API, MSG91, AWS S3
+- **AI / video:** Python, YOLO object detection, OpenCV, FFmpeg, OBS, vMix
+- **Also:** PHP, MySQL, Java, C/C++, Git, GitLab CI
 
 ---
 
-## 🌟 Personal Qualities
-- Adaptability and a results-driven mindset
-- Strong communication skills (written and verbal)
-- Ability to stay calm under pressure
+## 🎓 Education & certifications
+
+- MCA (Master of Computer Applications), Lachoo Memorial College of Science & Technology, Jodhpur
+- BCA (2023), Lachoo Memorial College of Science & Technology, Jodhpur
+- Salesforce Certified AI Associate
 
 ---
 
-<h3 align="left">📞 Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mahank11vasu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn Profile" height="30" width="40" /></a>
-<a href="https://instagram.com/mahankvasu" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram Profile" height="30" width="40" /></a>
-<a href="https://www.salesforce.com/trailblazer/mvasu22" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/salesforce.svg" alt="Salesforce Trailblazer" height="30" width="40" /></a>
-</p>
+## 📫 Contact
+
+[LinkedIn](https://linkedin.com/in/mahank11vasu) · [Salesforce Trailblazer](https://www.salesforce.com/trailblazer/mvasu22) · mahank11vasu@gmail.com
